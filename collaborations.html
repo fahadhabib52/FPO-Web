@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FPO — Collaborations</title>
+  <meta name="description" content="Explore FPO's collaborations with organizations and partners. Join us to create meaningful projects together.">
+  <meta name="keywords" content="FPO collaborations, partner organizations, student projects, mentorship, community partnerships, STEM, entrepreneurship, law, sustainability">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{--primary:#0d6efd;--accent:#0b5ed7}
+    body{font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;}
+
+    .hero-collab{
+      background: linear-gradient(135deg, rgba(13,110,253,0.1), rgba(11,94,215,0.03));
+      padding:6rem 0;
+      text-align:center;
+    }
+    .hero-collab h1{font-weight:700; margin-bottom:0.5rem;}
+    .hero-collab p{font-size:1.2rem;color:#555;}
+
+    .partner-card{
+      background:#f8f9fa;
+      border-radius:15px;
+      padding:1.5rem;
+      text-align:center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .partner-card:hover{
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+    }
+    .partner-card img{height:80px; object-fit:contain; margin-bottom:1rem;}
+
+    /* CTA */
+    #collab-cta{background: var(--primary); color:#fff; text-align:center; padding:4rem 2rem;}
+    #collab-cta .btn-light{color:var(--primary); font-weight:600;}
+
+    footer{background:#f8f9fa;padding:2rem 0;}
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">FPO</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+        <li class="nav-item"><a class="nav-link" href="impact.html">Impact</a></li>
+        <li class="nav-item"><a class="nav-link active" href="collaborations.html">Collaborations</a></li>
+        <li class="nav-item"><a class="nav-link" href="join.html">Join</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- HERO -->
+<header class="hero-collab">
+  <div class="container">
+    <h1>Our Collaborations</h1>
+    <p>Partnering with organizations to create meaningful learning opportunities for students.</p>
+  </div>
+</header>
+
+<!-- PARTNERS GRID -->
+<section class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2>Our Partners</h2>
+      <p class="text-muted">We work with organizations across sectors to deliver impactful programs.</p>
+    </div>
+    <div class="row g-4">
+
+      <!-- Partner 1 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="partner-card">
+          <img src="./assets/images.jpeg" alt="Aqua Advocates">
+          <h5>Aqua Advocates</h5>
+          <p class="text-muted">Collaborating on community legal awareness programs and workshops.</p>
+        </div>
+      </div>
+
+      <!-- Partner 2 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="partner-card">
+          <img src="./assets/logo.jpg" alt="Funoon Forum">
+          <h5>Funoon Forum</h5>
+          <p class="text-muted">Supporting creative workshops, arts, and entrepreneurship sessions for students.</p>
+        </div>
+      </div>
+
+      <!-- Partner 3 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="partner-card">
+          <img src="./assets/logo2.png" alt="EduTech Lab">
+          <h5>EduTech Lab</h5>
+          <p class="text-muted">STEM and tech innovation labs for hands-on student learning projects.</p>
+        </div>
+      </div>
+
+      <!-- Partner 4 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="partner-card">
+          <img src="./assets/logo3.png" alt="Green Future">
+          <h5>Green Future</h5>
+          <p class="text-muted">Joint sustainability and environmental awareness campaigns for youth.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA FOR NEW PARTNERS -->
+<section id="collab-cta">
+  <div class="container">
+    <h2>Want to Collaborate?</h2>
+    <p class="lead">Let's work together to create impactful programs for students and communities.</p>
+    <a href="contact.html" class="btn btn-light btn-lg">Reach Out to Us</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4">
+  <div class="container d-md-flex justify-content-between align-items-center">
+    <div class="mb-2 mb-md-0">
+      © <span id="year"></span> Future Professionals Organization (FPO). All Rights Reserved.
+    </div>
+    <div class="small text-muted">
+      Designed & Developed by FPO.
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

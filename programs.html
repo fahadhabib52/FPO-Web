@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FPO — Our Programs</title>
+  <meta name="description" content="Discover FPO's immersive programs in Law, Entrepreneurship, STEM, and Sustainability. Gain skills, experience, and mentorship.">
+  <meta name="keywords" content="FPO programs, law workshops, entrepreneurship mentorship, STEM labs, sustainability projects, student opportunities">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{--primary:#0d6efd;--accent:#0b5ed7}
+    body{font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;}
+    
+    /* HERO */
+    .hero-programs{
+      background: linear-gradient(90deg, rgba(13,110,253,0.1), rgba(11,94,215,0.05));
+      padding:6rem 0;
+      text-align:center;
+    }
+    .hero-programs h1{font-weight:700;}
+    .hero-programs p{font-size:1.2rem;color:#555;}
+
+    /* PROGRAM CARDS */
+    .program-card{
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .program-card:hover{
+      transform: translateY(-10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    .program-card img{height:200px;object-fit:cover;border-top-left-radius:8px;border-top-right-radius:8px;}
+    .program-stat{font-weight:700;color:var(--primary);margin-top:0.5rem;}
+
+    /* CTA SECTION */
+    #join-programs{background:#0d6efd;color:#fff;text-align:center;padding:4rem 0;}
+    #join-programs .btn-light{color:#0d6efd;font-weight:600;}
+
+    footer{background:#f8f9fa;padding:2rem 0;}
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">FPO</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="programs.html">Programs</a></li>
+        <li class="nav-item"><a class="nav-link" href="impact.html">Impact</a></li>
+        <li class="nav-item"><a class="nav-link" href="collaborations.html">Collaborations</a></li>
+        <li class="nav-item"><a class="nav-link" href="join.html">Join</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero-programs">
+  <div class="container">
+    <h1>Unlock Your Potential with FPO Programs</h1>
+    <p>From law to STEM, entrepreneurship to sustainability — hands-on learning, mentorship, and real-world impact await you.</p>
+    <a href="explore.html" target="_blank" class="btn btn-primary btn-lg mt-3">Explore Programs</a>
+  </div>
+</header>
+
+<!-- PROGRAM LIST -->
+<section id="program-list" class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Law -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card program-card h-100 shadow-sm">
+          <img src="./assets/law.avif" alt="law program">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Law & Policy</h5>
+            <p class="card-text text-muted">Learn legal reasoning, policy writing, and courtroom simulations guided by experienced mentors. Perfect for future lawyers and policy makers.</p>
+            <div class="program-stat">40+ students trained</div>
+            <a href="join.html" target="_blank" class="mt-auto btn btn-outline-primary">Apply Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Entrepreneurship -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card program-card h-100 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="entrepreneurship">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Entrepreneurship Track</h5>
+            <p class="card-text text-muted">Develop your business idea from concept to pitch. Access mentorship, micro-grants, and networking opportunities.</p>
+            <div class="program-stat">35+ student startups guided</div>
+            <a href="join.html" target="_blank" class="mt-auto btn btn-outline-primary">Apply Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEM -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card program-card h-100 shadow-sm">
+          <img src="./assets/labs.avif" alt="stem">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">STEM Labs</h5>
+            <p class="card-text text-muted">Coding, robotics, and data science projects with hands-on experiments. Showcase your work each term.</p>
+            <div class="program-stat">50+ projects completed</div>
+            <a href="join.html" target="_blank" class="mt-auto btn btn-outline-primary">Apply Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sustainability & Careers -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card program-card h-100 shadow-sm">
+          <img src="./assets/ttee.jpg" alt="sustainability">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Sustainability & Careers</h5>
+            <p class="card-text text-muted">Engage in community projects, sustainability initiatives, and career prep sessions with partner orgs.</p>
+            <div class="program-stat">60+ students benefited</div>
+            <a href="join.html" target="_blank" class="mt-auto btn btn-outline-primary">Apply Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 text-center mt-4">
+        <a href="join.html" target="_blank" class="btn btn-primary btn-lg">Partner / Join a Program</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN CTA -->
+<section id="join-programs">
+  <div class="container">
+    <h2>Get Started Today</h2>
+    <p class="lead">Join FPO programs and be part of impactful projects, mentorship sessions, and real-world learning experiences.</p>
+    <a href="join.html" target="_blank" class="btn btn-light btn-lg">Apply / Volunteer</a>
+  </div>
+</section>
+
+<footer class="py-4">
+  <div class="container d-md-flex justify-content-between align-items-center">
+    <div class="mb-2 mb-md-0">
+      © <span id="year"></span> Future Professionals Organization (FPO). All Rights Reserved.
+    </div>
+    <div class="small text-muted">
+    Designed & Developed by FPO.
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
